@@ -134,7 +134,7 @@ async function start() {
   indexes = LEVELS.map(meta => build(meta.level));
   const box = document.getElementById("q");
   const status = document.getElementById("status");
-  status.textContent = documents.length + " verses, four indexes ready";
+  if (status) status.textContent = documents.length + " verses, four indexes ready";
   box.disabled = false;
   box.addEventListener("input", () => render(box.value));
   for (const button of document.querySelectorAll(".example")) {
