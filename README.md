@@ -100,6 +100,11 @@ precomputed and there is no server.
 * **Suffix stripping hurts.** It buys the -ha queries and costs every other
   column, which is why the shipped index stops at stems and leans on the exact
   field rather than stripping further.
+* **Stripping the marks merges words that only the marks separate.** Search
+  بالكتاب on the live page and the prefix column's first result is a verse about
+  الكُتّاب (the scribes), not الكتاب (the book): same letters once the vowels are
+  gone, different word. That is the same trade the diacritizer project measured
+  from the other side.
 * **One register.** Classical poetry, heavily diacritized in the source and
   stripped here. Modern prose and dialect text would need their own evaluation.
 * **No relevance judgement.** "The source verse is in the top ten" is a proxy for
