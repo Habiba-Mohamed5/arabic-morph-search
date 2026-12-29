@@ -1,0 +1,25 @@
+:root { --ink:#12100e; --muted:#6b6357; --paper:#faf7f2; --line:#e2dbd0; --accent:#0f766e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Noto Sans Arabic","Segoe UI",system-ui,sans-serif; line-height:1.65; }
+main { max-width:60rem; margin:0 auto; padding:3rem 1.25rem 5rem; }
+h1 { font-size:1.6rem; margin:0 0 .3rem; }
+.sub { color:var(--muted); margin:0 0 2rem; font-size:.9rem; }
+.search input { width:100%; padding:.9rem 1rem; font:inherit; font-size:1.15rem;
+  border:1px solid var(--line); border-radius:12px; background:#fff; outline:none; }
+.search input:focus { border-color:var(--accent); }
+.hint { color:var(--muted); font-size:.85rem; margin:.6rem 0 0; }
+.example { border:1px solid var(--line); background:#fff; border-radius:999px;
+  padding:.2rem .7rem; font:inherit; font-size:.85rem; cursor:pointer; color:var(--accent); }
+.levels { display:grid; grid-template-columns:repeat(4,1fr); gap:.9rem; margin-top:1.6rem; }
+@media (max-width:900px){ .levels { grid-template-columns:1fr 1fr; } }
+.level { background:#fff; border:1px solid var(--line); border-radius:12px; padding:.8rem; }
+.level h3 { margin:0; font-size:.9rem; }
+.level .count { font-size:1.3rem; font-weight:700; color:var(--accent); }
+.level .count small { font-weight:400; color:var(--muted); font-size:.7rem; }
+.level ol { margin:.5rem 0 0; padding-inline-start:1.1rem; font-size:.85rem; }
+.level li { margin-bottom:.35rem; }
+.level mark { background:#e6f4f1; color:var(--ink); }
+.note { border-top:1px solid var(--line); margin-top:2.5rem; padding-top:1.4rem; }
+.note h2 { font-size:1rem; margin:0 0 .5rem; }
+.small { color:var(--muted); font-size:.85rem; }

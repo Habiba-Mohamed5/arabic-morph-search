@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بحث عربي يجد الكلمة كيفما كُتبت · Arabic search that finds the word however it is written</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>بحث عربي يجد الكلمة كيفما كُتبت</h1>
+    <p class="sub">Arabic search that finds the word however it is written · four tokenizers, one index each, built in this page</p>
+  </header>
+
+  <div class="search">
+    <input id="q" type="search" placeholder="اكتب كلمة… مثال: بالكتاب" autocomplete="off">
+    <p class="hint">Try <button class="example" data-q="بالكتاب">بالكتاب</button>
+      <button class="example" data-q="وكتب">وكتب</button>
+      <button class="example" data-q="الكتاب">الكتاب</button></p>
+  </div>
+
+  <div class="levels" id="levels"></div>
+
+  <section class="note">
+    <h2>What you are looking at</h2>
+    <p>
+      Each column is a different answer to "are these two words the same word".
+      <strong>exact</strong> compares letters, <strong>folded</strong> also treats أ/ا
+      and ة/ه as the same, <strong>prefixes</strong> strips و ب ك ل and ال when what is
+      left is a real word, <strong>suffixes</strong> also strips ها هم نا ون ين ات.
+      The last column indexes the stem and scores an exact-form match higher.
+    </p>
+    <p class="small">
+      The numbers above the results are how many of the 8,316 verses matched. On the
+      full corpus and 2,400 generated queries, exact search finds none of the prefixed
+      queries and the stem index finds about 80% of them, but ranks only half of those
+      into the top ten. The README has the whole table.
+    </p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
